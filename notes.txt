@@ -16,6 +16,13 @@ Ex: MongoDB.
 Database ---> Tables --> Data 
 (Schema)
 
+Entity --> real time object.
+Attributes --> data about the entity.
+
+Cat --> name, color, gender
+
+CatInfo --> name, color, gender.
+
 MySQL 
 ---------
 >> Open source Relational Database Management System.
@@ -28,3 +35,114 @@ Syntax:
 SELECT * FROM tbname;
 select * from tbname;
 >> Delimiter. ";"
+
+Datatypes 
+-----------
+Numeric Datatypes 
+--------------------
+INT --> Whole numbers 
+FLOAT --> Decimal Numbers 
+BIGINT --> Large whole Numbers 
+DOUBLE --> Large Decimals.
+
+String Datatypes
+------------------
+CHAR(n) --> fixed length character string. Ex: char(5) --> Valid:"Hello", "hi hi" Invalid: "Welcome", "Hi"
+VARCHAR(n) --> variable length char string. Ex: varchar(5) Valid: "Hello" "Hi", Invalid; "Welcome"
+TEXT --> paragraph
+
+Boolean 
+-------------
+BOOLEAN --> 1,0
+
+DATE and TIME 
+--------------
+DATE --> "yyyy-mm-dd" "2026-07-21"
+TIME --> "HH:MM:SS"
+DATETIME --> both
+
+Keys and Constraints 
+-----------------------
+Primary Key ---> It is used to identify a row uniquely. unique values and no null.
+
+Operators 
+----------
+=          
+!= <>
+<
+>
+<=
+>=
+
+Logical operators 
+---------------------
+AND 
+OR 
+NOT
+
+IN, NOT IN 
+------------
+Ex: where col IN/NOT IN (v1,v2....);
+
+BETWEEN (inclusive range)
+----------
+Ex: where col BETWEEN n1 AND n2;
+
+LIKE 
+-------
+pattern matching 
+Ex: where col LIKE pattern;
+
+Pattern 
+-----------
+% --> match 0 to inf number of chars 
+_ --> match only 1 char
+
+the strings that start with a ---> "a%" --> "anand", "aakvbhqsdfv", "a"
+the string that ends with a --> "%a" --> "aganda", "a"
+contains a --> "%a%"
+___a --> "arya", "potato"
+
+ORDER BY 
+-----------
+>> arrange the records 
+Ex: ... ORDER BY col ASC/DESC;
+
+LIMIT/OFFSET 
+---------------
+Ex: LIMIT n1 OFFSET n2.
+limit --> limit the number of records 
+offset --> skip the initial records 
+
+
+Queries 
+------------
+To create Database ---> CREATE DATABSE dbname;
+To select a db --> USE dbname;
+To create table ---> CREATE TABLE tbname (
+    col1 datatype constraint,
+    col2 dt cons,
+    .
+    .
+    .
+);
+
+To insert records --> INSERT INTO tbName (col details) VALUES (),(),()...
+To Retrive data from a table ---> SELECT (col details *) FROM tbname;
+To update a record ---> UPDATE tbname SET col=val, col=val...;
+To delete a record --> DELETE FROM tbname.
+
+SQL_SAFE_UPDATES --> update/delete only 1 record, where clause, condition depend on PK.
+
+CRUD 
+-------
+CREATE ---> INSERT
+READ --> SELECT 
+UPDATE --> UPDATE 
+DELETE --> DELETE
+
+WHERE 
+---------
+>> Used to apply filteration.
+SELECT, UPDATE, DELETE... WHERE cond;
+cond --> expression (boolean)
