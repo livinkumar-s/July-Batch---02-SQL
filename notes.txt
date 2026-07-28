@@ -146,3 +146,40 @@ WHERE
 >> Used to apply filteration.
 SELECT, UPDATE, DELETE... WHERE cond;
 cond --> expression (boolean)
+
+Functions 
+----------
+>> Block of code that performs a specific task. 
+
+Numeric Functions 
+-----------------
+ROUND --> round off a decimal number. round(dec,places)
+FLOOR(dec) ---> Floor value.
+CEIL(dec)
+ABS(num)
+MOD(num1,num2)
+SQRT(num)
+POWER(num1,num2)
+
+STRING Functions
+-----------------
+CONCAT(str1,str2....)
+LENGTH(str)
+UPPER(str)
+LOWER(str)
+REPLACE(str,old,new)
+SUBSTRING(str,start,length)
+TRIM(str)
+RTRIM(str)
+LTRIM(str)
+REVERSE()
+REPEAT()
+LPAD,RPAD(str,length,paddingStr)
+LOCATE(searchStr,str)
+
+DATE TIME Funcftions
+-------------------------
+CURDATE()
+CURTIME()
+NOW()
+DATEDIFF(d1,d2)
