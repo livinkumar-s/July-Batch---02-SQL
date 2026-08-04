@@ -64,6 +64,17 @@ DATETIME --> both
 Keys and Constraints 
 -----------------------
 Primary Key ---> It is used to identify a row uniquely. unique values and no null.
+Foreign Key --> It creates relationship between 2 tables.
+
+UNIQUE ---> ensures all are unique.
+NOT NULL ---> it ensures there is no null.
+AUTO_INCREMENT ---> it produces serial numbers.
+DEFAULT ---> it assigns default value to a column.
+CHECK --> insert records conditionally. CHECK (cond).
+
+Referential Actions 
+----------------------
+
 
 Operators 
 ----------
@@ -147,6 +158,9 @@ WHERE
 SELECT, UPDATE, DELETE... WHERE cond;
 cond --> expression (boolean)
 
+ALTER 
+------
+
 Functions 
 ----------
 >> Block of code that performs a specific task. 
@@ -183,3 +197,21 @@ CURDATE()
 CURTIME()
 NOW()
 DATEDIFF(d1,d2)
+
+
+cricketer 
+-----------
+id     name                email         isActive   noc
+--------------------------------------------------------
+1	Sachin Tendulkar	sachin@example.com	0	    100
+2	Virat Kohli	        virat@example.com	1	    87
+3	MS Dhoni	        ms@example.com	    1	    75
+4	Rohit Sharma	    rohit@example.com	1	    60
+
+jersey Number 
+--------------
+id    jersey    playerId (fk --> refer (id from cricketer))
+------------------------------
+1      18       2
+2      7        3
+3      333      5(invalid)
