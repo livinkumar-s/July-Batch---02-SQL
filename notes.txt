@@ -74,8 +74,19 @@ CHECK --> insert records conditionally. CHECK (cond).
 
 Referential Actions 
 ----------------------
+Restrict
+---------
+>> Prevents deleting/updating parent row.
 
+Cascade 
+-------
+>> Automatically deletes/updates child rows too.
 
+Set Null 
+---------
+>> Sets child foreign key value to NULL.
+
+No Action 
 Operators 
 ----------
 =          
@@ -198,6 +209,33 @@ CURTIME()
 NOW()
 DATEDIFF(d1,d2)
 
+Joins 
+---------
+It combines rows from 2 or more tables based on a related column.
+
+Inner Join 
+-----------
+>> Returns only matching records.
+Ex: select.... tb1 INNER JOIN tb2 ON related columns;
+
+LEFT Join 
+-----------
+>> Returns all records from left.
+>> only matching records from right table.
+Ex: select.... tb1 LEFT JOIN tb2 ON related columns;
+
+RIGHT Join 
+-----------
+>> Returns all records from right.
+>> only matching records from left table.
+Ex: select.... tb1 RIGHT JOIN tb2 ON related columns;
+
+FULL Join 
+-----------
+>> Returns all records from both.
+Ex: select.... tb1 RIGHT JOIN tb2 ON related columns
+UNION
+select.... tb1 LEFT JOIN tb2 ON related columns;
 
 cricketer 
 -----------
@@ -215,3 +253,12 @@ id    jersey    playerId (fk --> refer (id from cricketer))
 1      18       2
 2      7        3
 3      333      5(invalid)
+
+ipltem 
+-------------
+id    team      playerId 
+----------------------------
+1	    RCB	    2
+2	    MI	    3
+3	    CSK	    4
+4	    KKR	    10
