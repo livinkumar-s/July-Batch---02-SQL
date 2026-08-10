@@ -237,28 +237,23 @@ Ex: select.... tb1 RIGHT JOIN tb2 ON related columns
 UNION
 select.... tb1 LEFT JOIN tb2 ON related columns;
 
-cricketer 
------------
-id     name                email         isActive   noc
---------------------------------------------------------
-1	Sachin Tendulkar	sachin@example.com	0	    100
-2	Virat Kohli	        virat@example.com	1	    87
-3	MS Dhoni	        ms@example.com	    1	    75
-4	Rohit Sharma	    rohit@example.com	1	    60
+Aggregation and Grouping 
+---------------------------
+>> Aggregation means combining multiple rows and providing a single summarised value.
 
-jersey Number 
---------------
-id    jersey    playerId (fk --> refer (id from cricketer))
-------------------------------
-1      18       2
-2      7        3
-3      333      5(invalid)
+Aggregate Functions
+--------------------
+count --> it counts the rows or the records.
+sum
+avg
+max 
+min
 
-ipltem 
--------------
-id    team      playerId 
-----------------------------
-1	    RCB	    2
-2	    MI	    3
-3	    CSK	    4
-4	    KKR	    10
+Grouping 
+---------
+>> Used to group records having same values in a column.
+
+Ex:..aggr().....GROUP BY col;
+
+Filter the rows --> WHERE 
+Filter the Groups --> HAVING
