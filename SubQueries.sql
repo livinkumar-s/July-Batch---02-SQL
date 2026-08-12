@@ -44,3 +44,11 @@ where mark in (select mark from students where dept="eee");
 SELECT * FROM students s1 where 
 mark>(select avg(mark) from students where dept=s1.dept);
 
+ALTER TABLE actors ADD COLUMN noOfMovies int;
+SELECT * FROM actors;
+
+ALTER TABLE actors modify column name varchar(100);
+ALTER TABLE actors rename column noOfMovies TO movies;
+ALTER TABLE actors drop column noOfMovies;
+
+truncate table actors;

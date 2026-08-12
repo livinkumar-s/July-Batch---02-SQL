@@ -136,6 +136,11 @@ Ex: LIMIT n1 OFFSET n2.
 limit --> limit the number of records 
 offset --> skip the initial records 
 
+DDL --> Data Defenition Lang --> CREATE, TRUNCATE, ALTER...
+DML --> Data Manipulation Language ---> INSERT, UPDATE, DELETE 
+DQL --> Data Query Language ---> SELECT 
+TCL ---> Transaction Control Language 
+DCL --> Data Control Language.
 
 Queries 
 ------------
@@ -171,6 +176,20 @@ cond --> expression (boolean)
 
 ALTER 
 ------
+>> It is used to modify the structure of an existing table. 
+
+--> ALTER TABLE tbname .....(modify)
+
+To add a new col ---> ... ADD COLUMN colName dt codt;
+To add a new cols ---> ... ADD COLUMN colName1 dt codt, col2 dt cons....;
+To Modify a column --> ...MODIFY COLUMN col dt cons;
+To Rename a col ---> ... RENAME COLUMN col TO newName;
+To drop a column --> ... DROP COLUMN col;
+
+To Drop a table --> DROP TABL:E tbname; 
+To Drop DB ---> DROP DATABASE DBname;
+
+To Truncate a table --> TRUNCATE TABLE tbname;
 
 Functions 
 ----------
