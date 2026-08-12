@@ -42,3 +42,12 @@ select name, max(price) from products;
 
 select category,count(*) from products group by category;
 select category,avg(price) from products group by category HAVING avg(price)>50;
+
+select * from actors;
+
+
+SELECT * FROM actors
+ORDER BY age DESC;
+
+select max(age) from actors;
+select * from actors where age=72;

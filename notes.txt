@@ -257,3 +257,25 @@ Ex:..aggr().....GROUP BY col;
 
 Filter the rows --> WHERE 
 Filter the Groups --> HAVING
+
+
+Sub queries 
+-------------
+>> It is a query written inside another query.
+Ex: .....(sub query)....
+
+Inner query --> Produces Output --> Outer query uses that result.
+
+Single Row Subquery 
+--------------------
+>> returns only one row.
+
+Multi Row Subqueries 
+-----------------------
+>> Returns Multiple values.
+ANY, ALL
+IN, NOT IN 
+
+Correlated Subqueries 
+------------------------
+>> Correlated Subqueries depends on the current row of the outer query.
