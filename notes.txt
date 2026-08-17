@@ -139,7 +139,7 @@ offset --> skip the initial records
 DDL --> Data Defenition Lang --> CREATE, TRUNCATE, ALTER...
 DML --> Data Manipulation Language ---> INSERT, UPDATE, DELETE 
 DQL --> Data Query Language ---> SELECT 
-TCL ---> Transaction Control Language 
+TCL ---> Transaction Control Language (Start Transaction, Commit, Rollback, Savepoint...)
 DCL --> Data Control Language.
 
 Queries 
@@ -298,3 +298,32 @@ IN, NOT IN
 Correlated Subqueries 
 ------------------------
 >> Correlated Subqueries depends on the current row of the outer query.
+
+TCL --> Transaction Control Languages 
+---------------------------------------
+autocommit - on
+mySQL Server  --> Conn(DML)(commit,rollback)
+
+START TRANSACTION;
+sql1;
+sql2;
+SAVEPOINT s1;
+sql3;
+sql4;
+
+ROLLBACK TO s1;
+COMMIT;
+Commit/rollback
+
+START TRANSACTION;
+server    --->    mySQL (u1) success (1st -500)
+server    --->    mySQL (u2) success (2nd +500)
+ROLLBACK;
+COMMIT;
+
+ACID properties 
+--------------------
+Automicity --> All or Nothing 
+Consistency --> DB always remain valid.
+Isolation --> Multiple transaction can be executed paralelly.
+Durability 
