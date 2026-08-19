@@ -9,26 +9,30 @@ connection1=mysql.connector.connect(
 
 cursor=connection1.cursor()
 
-# cursor.execute("CREATE TABLE contacts (id int primary key auto_increment, name VARCHAR(50) NOT NULL, phone CHAR(10) NOT NULL UNIQUE)")
+while 1:
+    inp=int(input("0--> Exit\n1--> See All Contact\n2--> Add Contact\n3--> Update a Contact\n4--> Delete Contact\nChoose an Option: "))
 
-# cursor.execute("INSERT INTO contacts (name,phone) VALUES (%s,%s)",["Ben","7686878699"])
-# connection1.commit()
+    if inp==0:
+        break
+    elif inp==1:
+        pass
+    elif inp==2:
+        pass
+    elif inp==3:
+        searchterm=input("Search the contact here: ") ##hen
+        pattern=f"%{searchterm}%" #%hen%
+        cursor.execute("SELECT * from contacts WHERE name LIKE %s OR phone LIKE %s",[pattern,pattern])
+        matchingResult=cursor.fetchall()
+        for a,b,c in matchingResult:
+            print(f"ID:{a} Name:{b} Phone:{c}")
+        choosenId=int(input("Select a Contact ID to update: "))
+        cursor.execute("SELECT name,phone FROM contacts WHERE id=%s",[choosenId])
+        choosenContact=cursor.fetchone()
+        name= input(f"Enter the Name({choosenContact[0]}): ") #""
+        phone=input(f"Enter the Phone({choosenContact[1]}): ")
+        cursor.execute("UPDATE contacts SET name=%s, phone=%s WHERE id=%s",[choosenContact[0] if name=="" else name, choosenContact[1] if phone=="" else phone,choosenId])
+        connection1.commit()
+        print()
 
-# cursor.execute("SELECT * FROM contacts")
-# print(cursor.fetchall())
-
-# cursor.execute("UPDATE contacts SET name=%s where id=%s",["Benjamin",5])
-# connection1.commit()
-
-# cursor.execute()
-
-# print("Data Created")
-
-connection1.start_transaction()
-try:
-    cursor.execute("UPDATE bank set balance=balance-%s where bankId=%s",[500,1])
-    cursor.execute("UPDATE bank set balance=balance+%s where id=%s",[500,2])
-except Exception:
-    print("Transaction Failed")
-    connection1.rollback()
-connection1.commit()
+    elif inp==4:
+        pass

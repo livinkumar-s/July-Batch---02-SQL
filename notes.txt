@@ -335,5 +335,17 @@ Views
 
 To create views --> CREATE VIEW viewName AS SELECT....;
 
-Stored Procedures
-----------------------
+
+searching contact 
+|
+|
+filtered result 
+|
+|
+choosing contact 
+|
+|
+field value 
+|
+|
+Updation
