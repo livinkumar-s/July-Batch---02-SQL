@@ -327,3 +327,13 @@ Automicity --> All or Nothing
 Consistency --> DB always remain valid.
 Isolation --> Multiple transaction can be executed paralelly.
 Durability 
+
+Views 
+----------
+>> Virtual Table that stores an SQL query.
+>> Does not store physical data.
+
+To create views --> CREATE VIEW viewName AS SELECT....;
+
+Stored Procedures
+----------------------
